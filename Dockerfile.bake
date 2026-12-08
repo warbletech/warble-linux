@@ -3,7 +3,7 @@
 #
 # Pinned to a dated official archlinux image for reproducible tooling; bump the
 # tag deliberately (https://hub.docker.com/_/archlinux/tags?name=base-).
-FROM archlinux:base-20261122.0.629543
+FROM archlinux:base-20261129.0.632636
 
 # archiso: mkarchiso; grub: host-side grub-install/grub-mkstandalone for grub
 # boot modes; mtools/dosfstools/libisoburn/squashfs-tools: EFI image, ISO and
